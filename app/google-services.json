@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41129636118",
+    "project_id": "cointracker-7f284",
+    "storage_bucket": "cointracker-7f284.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41129636118:android:9a83742036420662c8a037",
+        "android_client_info": {
+          "package_name": "com.mek.cointracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyAZWZX4smDtKaatg2cyz9mbpBN7YzjoM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
